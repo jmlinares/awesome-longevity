@@ -115,6 +115,7 @@ Evidence-based optimization of human biology through technology, protocols, and 
 - [AEONUM vs Lifesum](https://aeonum.app/vs/lifesum) — Comparison
 - [AEONUM vs Yazio](https://aeonum.app/vs/yazio) — Comparison
 - [AEONUM vs Habitica](https://aeonum.app/vs/habitica) — Comparison
+- [Longevity World Cup](https://longevityworldcup.com/) — Open-source healthspan competition platform with biological-age calculators, public leaderboards, athlete profiles, and transparent ranking data.
 - Cronometer — Detailed micronutrient tracking
 - Oura Ring — Sleep and readiness tracking
 - WHOOP — Recovery and strain monitoring
