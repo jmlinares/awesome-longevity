@@ -118,6 +118,7 @@ Evidence-based optimization of human biology through technology, protocols, and 
 - Cronometer — Detailed micronutrient tracking
 - Oura Ring — Sleep and readiness tracking
 - WHOOP — Recovery and strain monitoring
+- [Supplement Cost-per-Serving Calculator](https://www.healthworldweb.com/supplement-cost-per-serving-calculator/) — Free, no-signup tool that compares supplements (NMN, collagen, vitamins) by cost per serving instead of bottle price; the arithmetic method is shown step by step.
 
 ## Interactive Tests
 
